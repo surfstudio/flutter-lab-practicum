@@ -1,0 +1,7 @@
+arb-dir: lib/l10n/arb # путь к директории с файлами строк
+template-arb-file: app_ru.arb # имя файла с строками
+output-dir: lib/l10n/generated # путь к директории с генерируемыми файлами
+output-localization-file: app_localizations.dart # имя файла с генерируемыми файлами
+synthetic-package: false # false, так как мы указали output-dir
+nullable-getter: false # не разрешаем при обращении к строкам получать null
+format: true # для вызова dart format после генерации файлов
